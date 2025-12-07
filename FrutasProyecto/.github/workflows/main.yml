@@ -1,0 +1,41 @@
+name: CI Build & Test (Frutas API)
+
+on:
+  push:
+    branches:
+      - main
+      - development
+  pull_request:
+    branches:
+      - main
+      - development
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: ⬇️ Checkout Código
+      uses: actions/checkout@v4
+
+    - name: 🛠️ Setup .NET 9 SDK
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '9.0.x'
+
+    - name: 📦 Restore Dependencias
+      run: dotnet restore ./WebApi/FruitAPI.sln
+
+    - name: ⚙️ Build Proyecto
+      run: dotnet build ./WebApi/FruitAPI.sln --configuration Release --no-restore
+      
+    - name: 🧪 Run All Unit Tests
+      run: dotnet test ./WebApi/FruitAPI.sln --logger trx --results-directory TestResults --no-build
+
+    - name: 🐳 Build and Tag Docker Image
+      uses: docker/build-push-action@v5
+      with:
+        context: .
+        file: ./WebApi/Frutas.Presentation/Dockerfile
+        tags: frutas-api:latest
+        push: false

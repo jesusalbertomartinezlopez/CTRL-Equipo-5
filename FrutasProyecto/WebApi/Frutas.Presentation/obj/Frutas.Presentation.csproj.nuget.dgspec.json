@@ -1,0 +1,331 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Presentation\\Frutas.Presentation.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Application\\Frutas.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Application\\Frutas.Application.csproj",
+        "projectName": "Frutas.Application",
+        "projectPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Application\\Frutas.Application.csproj",
+        "packagesPath": "C:\\Users\\Jesus Lopez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Jesus Lopez\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\Frutas.Domain.csproj": {
+                "projectPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\Frutas.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.6.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\Frutas.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\Frutas.Domain.csproj",
+        "projectName": "Frutas.Domain",
+        "projectPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\Frutas.Domain.csproj",
+        "packagesPath": "C:\\Users\\Jesus Lopez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Jesus Lopez\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Infrastructure\\Frutas.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Infrastructure\\Frutas.Infrastructure.csproj",
+        "projectName": "Frutas.Infrastructure",
+        "projectPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Infrastructure\\Frutas.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Jesus Lopez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Jesus Lopez\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\Frutas.Domain.csproj": {
+                "projectPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\Frutas.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.66, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.1.3, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0-rc.2.24520.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.0-rc.2.24520.10, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Presentation\\Frutas.Presentation.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Presentation\\Frutas.Presentation.csproj",
+        "projectName": "Frutas.Presentation",
+        "projectPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Presentation\\Frutas.Presentation.csproj",
+        "packagesPath": "C:\\Users\\Jesus Lopez\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Presentation\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Jesus Lopez\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Application\\Frutas.Application.csproj": {
+                "projectPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Application\\Frutas.Application.csproj"
+              },
+              "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\Frutas.Domain.csproj": {
+                "projectPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Domain\\Frutas.Domain.csproj"
+              },
+              "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Infrastructure\\Frutas.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Infrastructure\\Frutas.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[9.0.0-rc.2.24520.10, )"
+            },
+            "Microsoft.OpenApi": {
+              "target": "Package",
+              "version": "[1.6.17, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Serilog.Sinks.Seq": {
+              "target": "Package",
+              "version": "[5.0.1, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.7.0, )"
+            },
+            "prometheus-net.AspNetCore": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

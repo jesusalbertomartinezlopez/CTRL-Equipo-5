@@ -1,0 +1,15 @@
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\bin\Debug\net9.0\Frutas.Application.deps.json
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\bin\Debug\net9.0\Frutas.Application.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\bin\Debug\net9.0\Frutas.Application.pdb
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\bin\Debug\net9.0\Frutas.Domain.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\bin\Debug\net9.0\Frutas.Domain.pdb
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\Frutas.Application.csproj.AssemblyReference.cache
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\Frutas.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\Frutas.Application.AssemblyInfoInputs.cache
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\Frutas.Application.AssemblyInfo.cs
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\Frutas.Application.csproj.CoreCompileInputs.cache
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\Frutas.A.E0502F6B.Up2Date
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\Frutas.Application.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\refint\Frutas.Application.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\Frutas.Application.pdb
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Application\obj\Debug\net9.0\ref\Frutas.Application.dll

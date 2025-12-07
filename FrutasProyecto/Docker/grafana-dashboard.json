@@ -1,0 +1,14 @@
+{
+  "dashboard": {
+    "id": null,
+    "title": "Frutas API - Basic Metrics",
+    "panels": [
+      {
+        "type": "text",
+        "title": "Info",
+        "gridPos": { "x": 0, "y": 0, "w": 24, "h": 3 },
+        "options": { "content": "<h3>Frutas API - Métricas básicas</h3><p>Aquí se mostrarán métricas recogidas por Prometheus.</p>", "mode": "html" }
+      }
+    ]
+  }
+}

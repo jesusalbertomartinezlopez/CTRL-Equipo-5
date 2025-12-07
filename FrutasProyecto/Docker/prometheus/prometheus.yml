@@ -1,0 +1,13 @@
+global:
+  scrape_interval: 15s # El intervalo de raspado de métricas por defecto
+
+scrape_configs:
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  # Configuración para raspar las métricas de la API de Frutas
+  - job_name: 'frutas-api'
+    # La API de .NET (si usas AspNetCore.Diagnostics.HealthChecks) expone métricas en el puerto 8080
+    static_configs:
+      - targets: ['api:8080/metrics']

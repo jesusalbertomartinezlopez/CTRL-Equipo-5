@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "aHHCg88C1mw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jesus Lopez\\Documents\\ProyectoFrutas\\FrutasProyecto\\WebApi\\Frutas.Application\\Frutas.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jesus Lopez\\.nuget\\packages\\fluentvalidation\\11.6.0\\fluentvalidation.11.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}

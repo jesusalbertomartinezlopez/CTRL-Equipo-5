@@ -1,0 +1,15 @@
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\bin\Debug\net9.0\Frutas.Infrastructure.deps.json
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\bin\Debug\net9.0\Frutas.Infrastructure.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\bin\Debug\net9.0\Frutas.Infrastructure.pdb
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\bin\Debug\net9.0\Frutas.Domain.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\bin\Debug\net9.0\Frutas.Domain.pdb
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\Frutas.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\Frutas.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\Frutas.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\Frutas.Infrastructure.AssemblyInfo.cs
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\Frutas.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\Frutas.I.6373B6DC.Up2Date
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\Frutas.Infrastructure.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\refint\Frutas.Infrastructure.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\Frutas.Infrastructure.pdb
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Infrastructure\obj\Debug\net9.0\ref\Frutas.Infrastructure.dll

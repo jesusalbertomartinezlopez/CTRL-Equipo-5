@@ -1,0 +1,101 @@
+
+
+services:
+  # -----------------------------------------------------------
+  # 1. SERVICIO SQL SERVER (Base de datos - Existente)
+  # -----------------------------------------------------------
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: docker-sqlserver-1
+    environment:
+      SA_PASSWORD: "${DB_PASSWORD}"
+      ACCEPT_EULA: "Y"
+    # ATENCIÓN: El puerto de host es 1433 según tu snippet. Si usaste 1434, cámbialo aquí.
+    ports:
+      - "1433:1433" 
+    volumes:
+      - sql-data:/var/opt/mssql
+      # Asegúrate de que esta ruta sea correcta:
+      - ../MSSQL/01-CREATE-DATABASE-Frutas.sql:/usr/config/setup.sql
+    healthcheck:
+      test: ["CMD", "/opt/mssql-tools/bin/sqlcmd", "-S", "localhost", "-U", "sa", "-P", "${DB_PASSWORD}", "-Q", "select 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  # -----------------------------------------------------------
+  # 2. SERVICIO API (Backend .NET - Existente)
+  # -----------------------------------------------------------
+  api:
+    build:
+      context: ../WebApi/ 
+      dockerfile: Frutas.Presentation/Dockerfile 
+    container_name: docker-api-1
+    # La API ahora se accede a través de NGINX (puerto 80), pero mantenemos el mapeo para Swagger local:
+    ports:
+      - "${API_PORT}:8080" 
+    env_file:
+      - .env
+    environment:
+      # Cadena de conexión usando el nombre del servicio 'sqlserver'
+      ConnectionStrings__DefaultConnection: "Server=sqlserver;Database=${DB_NAME};User Id=sa;Password=${DB_PASSWORD};TrustServerCertificate=True;"
+      # NUEVO: Establecer el entorno de hosting a Development para activar Swagger
+      ASPNETCORE_ENVIRONMENT: "Development" 
+    depends_on:
+      # La API espera a que la DB esté iniciada
+      sqlserver:
+        condition: service_started
+
+  # -----------------------------------------------------------
+  # 3. NGINX Reverse Proxy (Seguridad y Rate Limiting) - NUEVO
+  # -----------------------------------------------------------
+  nginx:
+    image: nginx:latest
+    container_name: docker-nginx-1
+    # Puerto HTTP estándar (el usuario accederá aquí)
+    ports:
+      - "80:80" 
+    volumes:
+      # Monta la configuración de NGINX con Rate Limiting
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - api # NGINX debe esperar a que la API esté lista
+
+  # -----------------------------------------------------------
+  # 4. SEQ (Logging Centralizado) - NUEVO
+  # -----------------------------------------------------------
+  seq:
+    image: datalust/seq:latest
+    container_name: docker-seq-1
+    ports:
+      - "5341:5341" # Puerto de ingestión de logs
+      - "8081:80"   # UI Web de Seq (acceso: http://localhost:8081)
+    environment:
+      ACCEPT_EULA: Y
+    volumes:
+      - seq-data:/data/
+      
+  # -----------------------------------------------------------
+  # 5. Prometheus (Métricas) - NUEVO
+  # -----------------------------------------------------------
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: docker-prometheus-1
+    ports:
+      - "9090:9090" # UI Web de Prometheus (acceso: http://localhost:9090)
+    volumes:
+      # Monta la configuración para que Prometheus sepa dónde buscar la API
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+    depends_on:
+      - api # Necesita la API para empezar a raspar métricas
+
+
+# -----------------------------------------------------------
+# VOLUMENES PERSISTENTES
+# -----------------------------------------------------------
+volumes:
+  sql-data: # Volumen existente
+  seq-data: # Volumen nuevo para persistir los logs de Seq

@@ -1,0 +1,11 @@
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\bin\Debug\net9.0\Frutas.Domain.deps.json
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\bin\Debug\net9.0\Frutas.Domain.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\bin\Debug\net9.0\Frutas.Domain.pdb
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\obj\Debug\net9.0\Frutas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\obj\Debug\net9.0\Frutas.Domain.AssemblyInfoInputs.cache
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\obj\Debug\net9.0\Frutas.Domain.AssemblyInfo.cs
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\obj\Debug\net9.0\Frutas.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\obj\Debug\net9.0\Frutas.Domain.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\obj\Debug\net9.0\refint\Frutas.Domain.dll
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\obj\Debug\net9.0\Frutas.Domain.pdb
+C:\Users\Jesus Lopez\Documents\ProyectoFrutas\FrutasProyecto\WebApi\Frutas.Domain\obj\Debug\net9.0\ref\Frutas.Domain.dll
